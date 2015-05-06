@@ -1,8 +1,8 @@
 #Todo
 - [ ] Add creation methods to `MessagingProvider`
- - [ ] `MessagingProvider.sendMessage()`
- - [ ] `MessagingProvider.createConversation()`
- - [ ] `MessagingProvider.createContact()`
+ - [ ] `MessagingProvider.pushMessage()`
+ - [ ] `MessagingProvider.pushConversation()`
+ - [ ] `MessagingProvider.pushContact()`
 - [ ] Implement storage of XMPP credentials
  - [ ] Create `XMPPIdentity` model
  - [ ] Create adapter to store identity with [`AccountManager.addAccountExplicitly(String username, String password, Bundle userData)`](http://developer.android.com/reference/android/accounts/AccountManager.html#addAccountExplicitly(android.accounts.Account, java.lang.String, android.os.Bundle))
