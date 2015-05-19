@@ -1,6 +1,6 @@
 #Todo
 - [ ] Add creation methods to `MessagingProvider`
- - [ ] `MessagingProvider.pushMessage()`
+ - [X] `MessagingProvider.pushMessage()`
  - [ ] `MessagingProvider.pushConversation()`
  - [ ] `MessagingProvider.pushContact()`
 - [ ] Implement storage of XMPP credentials
